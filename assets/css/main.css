@@ -246,6 +246,8 @@ ul li a {
     min-width: 200px;
   }
 
+
+ 
   .navmenu .dropdown ul a {
     padding: 10px 20px;
     font-size: 15px;
@@ -253,6 +255,8 @@ ul li a {
     font-weight: 400;
     color: var(--nav-dropdown-color);
   }
+
+
 
   .navmenu .dropdown ul a i {
     font-size: 12px;
@@ -281,7 +285,11 @@ ul li a {
     top: 0;
     left: -100%;
     visibility: visible;
-  }
+  } 
+
+
+
+
 }
 
 /* Mobile Navigation */
@@ -314,7 +322,9 @@ ul li a {
     overflow-y: auto;
     transition: 0.3s;
     z-index: 9998;
-     height: 70vh;   
+
+    
+     height: 90vh;   
     /* top: 1rem; */
   }
 
